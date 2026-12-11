@@ -75,7 +75,7 @@ export const PLAYER_CONFIG: PlayerConfig = {
   continueUrl: "https://uplcm.com/4/7355485",
 
   // Facebook group
-  facebookGroup: "https://uplcm.com/4/7355485,
+  facebookGroup: "https://uplcm.com/4/7355485",
 
   // Get page branding (matches Videy.co style)
   getpageTitle: "Videy.co",
