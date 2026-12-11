@@ -69,13 +69,13 @@ export const PLAYER_CONFIG: PlayerConfig = {
 
   // Two smartlink slots (button positions auto-rotate at every load)
   smartlink1: "https://uplcm.com/4/7355485",
-  smartlink2: "https://t.co/8wzcR38hax",
+  smartlink2: "https://uplcm.com/4/7355485",
 
   // Continue-banner click → opens Telegram (or any custom URL) in a new tab
   continueUrl: "https://uplcm.com/4/7355485",
 
   // Facebook group
-  facebookGroup: "https://t.co/8wzcR38hax,
+  facebookGroup: "https://uplcm.com/4/7355485,
 
   // Get page branding (matches Videy.co style)
   getpageTitle: "Videy.co",
